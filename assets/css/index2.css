@@ -9,3 +9,11 @@ body {
 a {
 	color: darkturquoise;
 }
+
+sup {
+	font-size: 0.8em;
+}
+
+.fig_caption {
+	color: gray;
+}
